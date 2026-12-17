@@ -1,7 +1,7 @@
-// Plantel FOB: faz o app abrir sem internet.
+// Plantel Aves: faz o app abrir sem internet.
 // Ao publicar versão nova, troque VERSAO: o celular baixa a versão nova sozinho
 // e o app avisa "Versão nova pronta".
-const VERSAO = 'plantel-fob-1.0';
+const VERSAO = 'plantel-fob-1.0.1';
 const ARQUIVOS = ['./', './index.html', './manifest.webmanifest', './icone-192.png', './icone-512.png', './icone-maskable-512.png', './apple-touch-icon.png', './favicon.png'];
 
 self.addEventListener('install', (e) => {
